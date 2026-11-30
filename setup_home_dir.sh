@@ -6,7 +6,7 @@ cd /jupyter/work
 mkdir results
 
 # Rename 'rnaseq-workshop' to better describe its contents 
-mv -r rnaseq-workshop scripts
+mv rnaseq-workshop/ scripts
 
 # Change directory to home and make directories
 cd ~
